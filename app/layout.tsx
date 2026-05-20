@@ -1,0 +1,14 @@
+import "./globals.css";
+
+export const metadata = {
+  title: "E-Voting OSIS",
+  description: "Modern E-Voting"
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="id">
+      <body>{children}</body>
+    </html>
+  );
+}
